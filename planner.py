@@ -12,7 +12,7 @@ LINKS = [("entrance", "west_hall"), ("west_hall", "north_hall"),
          ("west_hall", "south_hall"), ("south_hall", "kitchen"),
          ("kitchen", "dining"), ("north_hall", "bedroom_1"),
          ("bedroom_1", "bedroom_door"), ("bedroom_door", "bedroom_2")]
-# extra links that make loops go here once checked in the simulator
+LINKS.append(("south_hall", "dining"))  # loop link, drive-tested in the simulator
 
 Location = UserType("Location")
 Item = UserType("Item")
