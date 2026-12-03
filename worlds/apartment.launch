@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<launch>
+  <arg name="namespace" default="hsrb"/>
+  <arg name="personal_name" default="" />
+  <arg name="debug" default="false"/>
+  <arg name="gui" default="true" />
+  <arg name="rviz" default="true"/>
+  <arg name="gazebo_visualization" default="false" />
+  <arg name="use_manipulation" default="true" />
+  <arg name="use_navigation" default="true" />
+  <arg name="use_perception" default="true" />
+  <arg name="use_task" default="true" />
+  <arg name="use_teleop" default="true" />
+  <arg name="use_web" default="true" />
+  <arg name="use_laser_odom" default="false" />
+  <arg name="paused" default="true" />
+  <arg name="fast_physics" default="false" />
+  <arg name="robot_name" default="$(optenv ROBOT_NAME hsrb)" />
+
+  <include file="$(find hsrb_gazebo_launch)/launch/include/hsrb_gazebo_common.xml" pass_all_args="true" >
+    <arg name="map" value="/home/muhex/planning/worlds/apartment.yaml" />
+    <arg name="world_name" value="/home/muhex/planning/worlds/apartment.world"/>
+    <arg name="robot_pos" value="-x 1.0 -y 4.5 -z 0 -Y 0" />
+    <arg name="ground_truth_xyz_offset" value="0.0\ 0.0\ 0.0" />
+    <arg name="ground_truth_rpy_offset" value="0.0\ 0.0\ 0.0" />
+  </include>
+    <group ns="laser_2d_localizer">
+    <param name="init_x" value="1.0" />
+    <param name="init_y" value="4.5" />
+    <param name="init_theta_deg" value="0.0" />
+  </group>
+</launch>

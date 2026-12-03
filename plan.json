@@ -1,0 +1,73 @@
+[
+  {
+    "action": "move",
+    "args": [
+      "entrance",
+      "west_hall"
+    ]
+  },
+  {
+    "action": "move",
+    "args": [
+      "west_hall",
+      "north_hall"
+    ]
+  },
+  {
+    "action": "move",
+    "args": [
+      "north_hall",
+      "bedroom_1"
+    ]
+  },
+  {
+    "action": "pick",
+    "args": [
+      "sweater",
+      "bedroom_1"
+    ]
+  },
+  {
+    "action": "move",
+    "args": [
+      "bedroom_1",
+      "north_hall"
+    ]
+  },
+  {
+    "action": "move",
+    "args": [
+      "north_hall",
+      "west_hall"
+    ]
+  },
+  {
+    "action": "move",
+    "args": [
+      "west_hall",
+      "south_hall"
+    ]
+  },
+  {
+    "action": "move",
+    "args": [
+      "south_hall",
+      "kitchen"
+    ]
+  },
+  {
+    "action": "move",
+    "args": [
+      "kitchen",
+      "dining"
+    ]
+  },
+  {
+    "action": "hand_over",
+    "args": [
+      "sweater",
+      "elliot",
+      "dining"
+    ]
+  }
+]
